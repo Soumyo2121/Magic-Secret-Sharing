@@ -21,11 +21,3 @@ P(\phi)|+\rangle
 
 enabling non-Clifford quantum computation.
 
-## Repository Structure
-
-```text
-src/              Core MSS implementations
-notebooks/        Simulations and experiments
-hardware/         IBM Quantum execution scripts
-tomography/       State reconstruction utilities
-plots/            Figures and analysis
